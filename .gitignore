@@ -1,0 +1,6 @@
+venv/
+*.parquet
+DelayedFlights.csv
+__pycache__/
+*.log
+hs_err_pid*.log
